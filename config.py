@@ -15,7 +15,7 @@ class Settings(BaseSettings):
     bot_token:str = Field(validation_alias="BOT_TOKEN")
     log_level:str = "INFO"
 
-    telethon_miron:str
+    telethon_miron:str = "none"
 
     @field_validator("bot_token")
     @classmethod
