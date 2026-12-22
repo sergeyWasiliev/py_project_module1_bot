@@ -3,7 +3,7 @@ from config import settings
 
 button1 = KeyboardButton(text="/start")
 button2 = KeyboardButton(text="/stop")
-button3 = KeyboardButton(text="/miron")
+button3 = KeyboardButton(text="/translate")
 button4 = KeyboardButton(text="/test")
 button5 = KeyboardButton(text="Привет")
 button6 = KeyboardButton(text="Пока")
